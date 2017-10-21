@@ -1,7 +1,7 @@
-# 列表
-## [数据库表](#数据库表)
+## 列表
+### [数据库表](#数据库表)
 
-## 数据库表<span id='#数据库表'></span>
+### 数据库表<span id='#数据库表'></span>
 
 ```
 USE `giftroom`;
@@ -20,3 +20,9 @@ CREATE TABLE `giftroom_user` (
 ) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8 COMMENT '用户表';
 
 ```
+
+
+#### 参数
+参数名称|参数类型|是否必须参数|描述
+:----:|:-----:|:-----:
+name|string|是|用户名
