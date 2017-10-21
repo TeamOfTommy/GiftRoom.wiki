@@ -1,0 +1,14 @@
+USE `giftroom`;
+
+CREATE TABLE `giftroom_user` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `name` varchar(45) NOT NULL COMMENT '用户名 注册后不可修改 唯一',
+  `nickname` varchar(45) NOT NULL COMMENT '昵称 可修改',
+  `real_name` varchar(45) NOT NULL DEFAULT '' COMMENT '姓名',
+  `gender` varchar(10) NULL COMMENT '性别',
+  `telnumber` int(11) NOT NULL COMMENT '手机号',
+  `user_type` int(11) NOT NULL DEFAULT '' COMMENT '用户类型 1-普通会员 2-vip', 
+  `reg_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '注册时间',
+  `modify_password_time` timestamp NOT NULL DEFAULT '2017-10-21 00:00:00' COMMENT '修改时间',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8 COMMENT '用户表';
