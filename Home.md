@@ -1,5 +1,8 @@
+###数据库表
 USE `giftroom`;
 
+
+```
 CREATE TABLE `giftroom_user` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(45) NOT NULL COMMENT '用户名 注册后不可修改 唯一',
@@ -12,3 +15,5 @@ CREATE TABLE `giftroom_user` (
   `modify_password_time` timestamp NOT NULL DEFAULT '2017-10-21 00:00:00' COMMENT '修改时间',
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8 COMMENT '用户表';
+
+```
