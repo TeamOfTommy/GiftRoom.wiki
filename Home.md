@@ -16,6 +16,7 @@ CREATE TABLE `users` (
   `gender` varchar(10) NULL COMMENT '性别',
   `telnumber` varchar(12) NOT NULL COMMENT '手机号',
   `user_type` int(11) NOT NULL DEFAULT '' COMMENT '用户类型 1-普通会员 2-vip', 
+  `user_status` int(11) NOT NULL DEFAULT '' COMMENT '用户状态 0-注销 1-正常', 
   `reg_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '注册时间',
   `modify_time` timestamp NOT NULL DEFAULT '2017-10-21 00:00:00' COMMENT '修改时间',
   PRIMARY KEY (`id`)
