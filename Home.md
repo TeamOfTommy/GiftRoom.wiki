@@ -1,5 +1,6 @@
 ## 列表
 ### [数据库表](#数据库表)
+### [接口1-注册](#用户注册接口)
 
 ### 数据库表<span id='#数据库表'></span>
 
@@ -20,6 +21,8 @@ CREATE TABLE `giftroom_user` (
 ) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8 COMMENT '用户表';
 
 ```
+
+### 用户注册接口<span id='#用户注册接口'></span>
 
 
 #### 参数
