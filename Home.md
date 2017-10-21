@@ -12,6 +12,7 @@ CREATE TABLE `users` (
   `name` varchar(45) NULL COMMENT '用户名 注册后不可修改 唯一',
   `nickname` varchar(45) NOT NULL COMMENT '昵称 可修改',
   `realname` varchar(45) NULL DEFAULT '' COMMENT '姓名',
+  `password` varchar(45) NOT NULL DEFAULT '' COMMENT '密码',
   `gender` varchar(10) NULL COMMENT '性别',
   `telnumber` varchar(12) NOT NULL COMMENT '手机号',
   `user_type` int(11) NOT NULL DEFAULT '' COMMENT '用户类型 1-普通会员 2-vip', 
