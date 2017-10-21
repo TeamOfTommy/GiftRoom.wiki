@@ -1,8 +1,8 @@
-###数据库表
-USE `giftroom`;
-
+##数据库表
 
 ```
+USE `giftroom`;
+
 CREATE TABLE `giftroom_user` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(45) NOT NULL COMMENT '用户名 注册后不可修改 唯一',
