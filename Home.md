@@ -13,7 +13,7 @@ CREATE TABLE `giftroom_user` (
   `nickname` varchar(45) NOT NULL COMMENT '昵称 可修改',
   `realname` varchar(45) NULL DEFAULT '' COMMENT '姓名',
   `gender` varchar(10) NULL COMMENT '性别',
-  `telnumber` int(11) NOT NULL COMMENT '手机号',
+  `telnumber` varchar(12) NOT NULL COMMENT '手机号',
   `user_type` int(11) NOT NULL DEFAULT '' COMMENT '用户类型 1-普通会员 2-vip', 
   `reg_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '注册时间',
   `modify_password_time` timestamp NOT NULL DEFAULT '2017-10-21 00:00:00' COMMENT '修改时间',
