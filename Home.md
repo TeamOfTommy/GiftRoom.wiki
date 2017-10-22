@@ -43,6 +43,7 @@ code|string|是|验证码
 code|int|是|1001-sever error,2001-smscode error,0-success
 
 #### 返回例子
+```
 {
     code: 0,
     data: {
@@ -61,6 +62,7 @@ code|int|是|1001-sever error,2001-smscode error,0-success
     message: "success",
     ts: 1508661994198
 }
+```
 
 ### 发验证码接口<span id='#发验证码接口'></span>
 ### 接口:/userapi/user/smscode/send/{telnumber}.do
@@ -103,6 +105,7 @@ telnumber|string|是|手机号
 code|int|是|1001-sever error,2001-smscode error,0-success
 
 #### 返回例子
+```
 {
     code: 0,
     data: {
@@ -121,3 +124,4 @@ code|int|是|1001-sever error,2001-smscode error,0-success
     message: "success",
     ts: 1508661994198
 }
+```
