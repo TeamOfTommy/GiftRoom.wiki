@@ -34,6 +34,8 @@ CREATE TABLE `users` (
 name|string|是|用户名
 
 ### 发验证码接口<span id='#发验证码接口'></span>
+### 接口:/userapi/user/smscode/send/{telnumber}.do
+
 #### 参数
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
