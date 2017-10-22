@@ -29,7 +29,7 @@ CREATE TABLE `users` (
 ```
 
 ### 用户注册接口<span id='#用户注册接口'></span>
-### 接口:/userapi/user/reg/{nickname}/{password}/{telnumber}.do
+### 接口:/userapi/user/reg/{telnumber}.do
 
 #### 参数
 参数名称|参数类型|是否必须参数|描述
@@ -93,7 +93,7 @@ code|int|是|1001-sever error,2001-smscode error,0-success
 ```
 
 ### 用户登录接口<span id='#用户登录接口'></span>
-### 接口:/userapi/user/login/{password}/{telnumber}.do
+### 接口:/userapi/user/login/{telnumber}.do
 
 #### 参数
 参数名称|参数类型|是否必须参数|描述
