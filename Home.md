@@ -2,6 +2,7 @@
 ## [数据库表](#数据库表)
 ### [接口1-用户注册](#用户注册接口)
 ### [接口2-发验证码](#发验证码接口)
+### [接口3-用户登录](#用户登录接口)
 
 ### 数据库表<span id='#数据库表'></span>
 
@@ -26,12 +27,40 @@ CREATE TABLE `users` (
 ```
 
 ### 用户注册接口<span id='#用户注册接口'></span>
-
+### 接口:/userapi/user/reg/{nickname}/{password}/{telnumber}.do
 
 #### 参数
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
-name|string|是|用户名
+nickname|string|是|用户昵称
+password|string|是|用户密码
+telnumber|string|是|手机号
+msgId|string|是|发验证码接口返回的短信id
+code|string|是|验证码
+#### 返回结果
+参数名称|参数类型|是否必须参数|描述
+:----:|:-----:|:-----:|:-----:
+code|int|是|1001-sever error,2001-smscode error,0-success
+
+#### 返回例子
+{
+    code: 0,
+    data: {
+        id: 26,
+        name: null,
+        nickname: "tommy",
+        realName: "",
+        password: "123456",
+        gender: null,
+        telnumber: "18365103567",
+        userType: null,
+        userStataus: null,
+        regTime: null,
+        modifyTime: null
+    },
+    message: "success",
+    ts: 1508661994198
+}
 
 ### 发验证码接口<span id='#发验证码接口'></span>
 ### 接口:/userapi/user/smscode/send/{telnumber}.do
@@ -50,11 +79,45 @@ code|int|是|1001-sever error,2001-smscode error,0-success
 #### 返回例子
 ```
 {
-code: 0,
-data: {
-msgId: "356346537323"
-},
-message: "success",
-ts: 1508663708696
+    code: 0,
+    data: {
+        msgId: "356346537323"
+    },
+    message: "success",
+    ts: 1508663708696
 }
 ```
+
+### 用户登录接口<span id='#用户登录接口'></span>
+### 接口:/userapi/user/login/{password}/{telnumber}.do
+
+#### 参数
+参数名称|参数类型|是否必须参数|描述
+:----:|:-----:|:-----:|:-----:
+password|string|是|用户密码
+telnumber|string|是|手机号
+
+#### 返回结果
+参数名称|参数类型|是否必须参数|描述
+:----:|:-----:|:-----:|:-----:
+code|int|是|1001-sever error,2001-smscode error,0-success
+
+#### 返回例子
+{
+    code: 0,
+    data: {
+        id: 26,
+        name: null,
+        nickname: "tommy",
+        realName: "",
+        password: "123456",
+        gender: null,
+        telnumber: "18365103567",
+        userType: null,
+        userStataus: null,
+        regTime: null,
+        modifyTime: null
+    },
+    message: "success",
+    ts: 1508661994198
+}
