@@ -43,7 +43,7 @@ code|string|是|验证码
 #### 返回结果
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
-code|int|是|1001-sever error,2001-smscode error,0-success
+code|int|是|1001-sever error,2001-smscode error,3001-telnumber exist,0-success
 
 #### 返回例子
 ```
@@ -79,7 +79,7 @@ telnumber|string|是|手机号
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
 msgId|string|是|短信Id,验证时需要回传
-code|int|是|1001-sever error,2001-smscode error,0-success
+code|int|是|1001-sever error,2001-smscode error,3001-telnumber exist,0-success
 
 #### 返回例子
 ```
@@ -105,7 +105,7 @@ telnumber|string|是|手机号
 #### 返回结果
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
-code|int|是|1001-sever error,2001-smscode error,0-success
+code|int|是|1001-sever error,2001-smscode error,3001-telnumber exist,0-success
 
 #### 返回例子
 ```
