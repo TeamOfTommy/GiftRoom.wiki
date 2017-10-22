@@ -29,7 +29,8 @@ CREATE TABLE `users` (
 ```
 
 ### 用户注册接口<span id='#用户注册接口'></span>
-### 接口:/userapi/user/reg/{telnumber}.do   Method: Post
+### 接口:/userapi/user/reg/{telnumber}.do   
+    Method: Post
 
 #### 参数
 参数名称|参数类型|是否必须参数|描述
