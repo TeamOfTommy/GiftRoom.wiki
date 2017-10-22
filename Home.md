@@ -41,7 +41,20 @@ name|string|是|用户名
 :----:|:-----:|:-----:|:-----:
 telnumber|string|是|手机号
 
-### 返回结果
+#### 返回结果
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
 msgId|string|是|短信Id,验证时需要回传
+code|int|是|1001-sever error,2001-smscode error,0-success
+
+#### 返回例子
+```
+{
+code: 0,
+data: {
+msgId: "356346537323"
+},
+message: "success",
+ts: 1508663708696
+}
+```
