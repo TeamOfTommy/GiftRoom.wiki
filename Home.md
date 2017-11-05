@@ -5,7 +5,7 @@
 ### [接口103-用户登录](#用户登录接口)
 ### [接口201-房间列表获取](#房间列表获取接口)
 
-### server: http://112.74.49.61:8090/GiftRoom
+### server: http://tommyyang.cn:8090/GiftRoom
 
 ### 数据库表<span id='#数据库表'></span>
 
