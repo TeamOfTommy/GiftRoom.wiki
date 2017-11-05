@@ -27,6 +27,19 @@ CREATE TABLE `users` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8 COMMENT '用户表';
 
+CREATE TABLE `rooms` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `num` varchar(45) NOT NULL COMMENT '房间号-唯一',
+  `name` varchar(45) NOT NULL COMMENT '房间名',
+  `url` varchar(45) NOT NULL '' COMMENT '房间路径',
+  `picture` varchar(45) NOT NULL DEFAULT '' COMMENT '房间图像路径',
+  `onlinenum` INTEGER NOT NULL DEFAULT 0 COMMENT '房间在线人数',
+  `status` int(11) NOT NULL DEFAULT 1 COMMENT '房间状态 0-删除 1-正常',
+  `c1` varchar(12) NULL COMMENT '扩展1',
+  `c2` int(11) NULL COMMENT '扩展2',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8 COMMENT '房间表';
+
 ```
 
 ### 用户注册接口<span id='#用户注册接口'></span>
