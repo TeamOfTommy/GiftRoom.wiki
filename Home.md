@@ -31,7 +31,7 @@ CREATE TABLE `rooms` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `num` varchar(45) NOT NULL COMMENT '房间号-唯一',
   `name` varchar(45) NOT NULL COMMENT '房间名',
-  `url` varchar(45) NOT NULL '' COMMENT '房间路径',
+  `url` varchar(45) NOT NULL DEFAULT '' COMMENT '房间路径',
   `picture` varchar(45) NOT NULL DEFAULT '' COMMENT '房间图像路径',
   `onlinenum` INTEGER NOT NULL DEFAULT 0 COMMENT '房间在线人数',
   `status` int(11) NOT NULL DEFAULT 1 COMMENT '房间状态 0-删除 1-正常',
