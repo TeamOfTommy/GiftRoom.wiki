@@ -154,3 +154,56 @@ code|int|是|1001-sever error,2001-smscode error,3001-telnumber exist,0-success
 参数名称|参数类型|是否必须参数|描述
 :----:|:-----:|:-----:|:-----:
 code|int|是|1001-sever error,2001-smscode error,3001-telnumber exist,0-success
+
+#### 返回例子
+
+```
+{
+code: 0,
+data: [
+{
+id: 1,
+num: "10001",
+name: "测试房间1",
+picture: "",
+onlinenum: "0",
+status: 1
+},
+{
+id: 2,
+num: "10002",
+name: "测试房间2",
+picture: "",
+onlinenum: "0",
+status: 1
+},
+{
+id: 3,
+num: "10003",
+name: "测试房间3",
+picture: "",
+onlinenum: "0",
+status: 1
+},
+{
+id: 4,
+num: "10004",
+name: "测试房间4",
+picture: "",
+onlinenum: "0",
+status: 1
+},
+{
+id: 5,
+num: "10005",
+name: "测试房间5",
+picture: "",
+onlinenum: "0",
+status: 1
+}
+],
+message: "success",
+ts: 1510996423142
+}
+
+```
